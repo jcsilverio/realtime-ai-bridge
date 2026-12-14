@@ -7,7 +7,8 @@ A LangGraph agent picks a clip from a catalog of 11 animations across five
 categories (attack, react, emote, interact, and cast) and writes its choice to a JSON
 file. The UE 5.4 project picks up that file and plays the matching montage. If
 nothing in the catalog fits, the agent refuses and gives the reason rather than
-playing the wrong clip.
+playing the wrong clip. The same agent also runs as an
+[MCP server](#use-from-an-mcp-client), so an AI assistant can drive the character.
 
 ![Three typed requests make the Unreal character cast a spell, dance, and drink](docs/images/hero.gif)
 
