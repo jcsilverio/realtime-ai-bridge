@@ -6,7 +6,8 @@ Type a request like "throw a quick jab" and an Unreal Engine 5 character plays i
 A LangGraph agent picks a clip from a catalog of 11 animations across five
 categories (attack, react, emote, interact, and cast) and writes its choice to a JSON
 file. The UE 5.4 project picks up that file and plays the matching montage. If
-nothing in the catalog fits, nothing plays.
+nothing in the catalog fits, the agent refuses and gives the reason rather than
+playing the wrong clip.
 
 ![Three typed requests make the Unreal character cast a spell, dance, and drink](docs/images/hero.gif)
 
